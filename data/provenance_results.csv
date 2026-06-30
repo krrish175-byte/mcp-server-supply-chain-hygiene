@@ -1,0 +1,605 @@
+package_id,has_release,provenance_asset_found,slsa_verifier_result,status,failure_reason
+aa7c0c7117aabcbc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/codespar/mcp-dev-latam/releases/latest
+d042dc625cc7abd0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mcparmory/registry/releases/latest
+b0dd549230db028b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ryudi84/sovereign-mcp-servers/releases/latest
+160f01d4b0865eca,True,False,not_applicable,success,
+f0823134fe3c927a,True,False,not_applicable,success,
+8e966840899ab753,True,False,not_applicable,success,
+6193b6efb653aaeb,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mindstone/mcp-servers/releases/latest
+7e75c861d8588e15,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/nirholas/three.ws/releases/latest
+1dce05e856dee31b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/geraservicesuk/globetura/releases/latest
+755213074b46b4d4,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/infoinlet-marketplace/marketplace/releases/latest
+7124e1026bb03197,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/varvararatta/botfactory-mcp/releases/latest
+077e26d8586b39a0,True,False,not_applicable,success,
+f532188630911f65,True,False,not_applicable,success,
+a961a29b4f6bcbd2,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/dailyaiagents-cpu/dailyai-os/releases/latest
+be4d1a94a01b341d,True,False,not_applicable,success,
+15c253384785f232,True,False,not_applicable,success,
+738eda85473f22ac,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/xyver/daedal-map/releases/latest
+195222eaac1a158e,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mukundakatta/mcp-stack/releases/latest
+27f9f37604a2a796,True,False,not_applicable,success,
+c2eda8f0a6a02893,True,False,not_applicable,success,
+b364b38eb2fd4c27,False,False,not_applicable,failed,"GitHub API error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+a4ebcbfb3fcfad2e,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/darkhorseone/mcp-servers/releases/latest
+95fd1a8ac9471106,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/doc2mcp/doc2mcp/releases/latest
+0bc6b63f885d3827,True,False,not_applicable,success,
+84d3fc5916248b31,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mansurjisan/ocean-mcp/releases/latest
+facecacbbc77f929,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/xpaysh/mcp-server/releases/latest
+d2468da0f50ea1fc,True,False,not_applicable,success,
+c65fe017e557f3dd,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/bap-microsoft/mcp-platform/releases/latest
+b2a1c19ac82dfdfa,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/dingdawg/dingdawg-agent-1/releases/latest
+aa3a52e6b62df12c,True,False,not_applicable,success,
+49a60187b0cb4536,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mikerawsonnz/gosce-agents/releases/latest
+65603054f6a6a1eb,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/scope-bid/scope-mcp/releases/latest
+268d0282e76b2922,True,False,not_applicable,success,
+4d12450af0f62a3f,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/kota1026/quantum-shield/releases/latest
+5322428ff3d6d14e,True,False,not_applicable,success,
+cc78afe8b22c56b0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/stratalize/stratalize/releases/latest
+a53cb8b2004354d5,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/andrewschristison/pondlog/releases/latest
+cea4615b6bd84013,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ansvar-systems/ansvar-mcp-gateway/releases/latest
+78d1cba3579afa8f,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/avadev/mcp/releases/latest
+a5ad5124eb0254aa,True,False,not_applicable,success,
+cd0bc010a87743c5,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/marceausolutions/dev-sandbox/releases/latest
+13261ec3dbe5e693,True,False,not_applicable,success,
+7e0aae13bae0a5bf,True,False,not_applicable,success,
+69557537ca6b7e5d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/tenzro/tenzro-network/releases/latest
+96e61adcb9bd01c3,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/theyahia/mcp-servers/releases/latest
+fbe0ea7522491a81,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/vdappdev2/verusidx-mcp/releases/latest
+fe3f081157851649,True,False,not_applicable,success,
+bf2fc70514d16346,True,False,not_applicable,success,
+2b9cc32f4da5d09e,True,False,not_applicable,success,
+4f636d44e8f43299,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mhncity/noonai-dis-mcp-server/releases/latest
+e65aa04be2b1b673,True,False,not_applicable,success,
+79c82edb7d7245ea,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/rabyavalla/bonsai-api/releases/latest
+6211166083371ff0,True,False,not_applicable,success,
+4bd35db290a65335,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/0xka13b/microsoft-mcps/releases/latest
+f2c83bc0e57b3769,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/arjunkmrm/time/releases/latest
+c16e9647fc6a2d40,True,False,not_applicable,success,
+4121f416ba28fd9b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/gate/gate-mcp/releases/latest
+2f0e0c260b69404e,True,False,not_applicable,success,
+2ec46ae3b722041f,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/marcelo-ochoa/servers/releases/latest
+12de9cefd8f87b50,True,False,not_applicable,success,
+cf0c80267a5128c1,True,False,not_applicable,success,
+0cb055c94ddceb95,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/nirholas/ethereum-wallet-toolkit/releases/latest
+b59b19d9c8b8218f,True,False,not_applicable,success,
+b320b2775e6f335d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/samarth-23-eng/india-mcp/releases/latest
+8631456bb23ea804,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/scopeblind/scopeblindd2/releases/latest
+95fd9ca8d4e56ec9,True,False,not_applicable,success,
+c7ca00fb9fed1951,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/smithery-ai/mcp-servers/releases/latest
+c1dbcfb18deff02b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/zoom/mcp-registry/releases/latest
+558bcdd9b21d74c8,True,False,not_applicable,success,
+e926146b12d77dd6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aganium/agenium/releases/latest
+4204f7a2428d1d33,True,False,not_applicable,success,
+f4f4240ecbac398c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/autostackup/autostackup/releases/latest
+579d8255eced9d16,True,False,not_applicable,success,
+cc91cd30a4d1a96c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/boolsai-ai/mcp/releases/latest
+3e2adc7cd9513f67,True,False,not_applicable,success,
+1193c27a20381adc,True,False,not_applicable,success,
+c11166284183a811,True,False,not_applicable,success,
+396ee7d97970ecaf,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/cyanheads/git-mcp-server/releases/latest
+255905d7dea64e98,True,False,not_applicable,success,
+bf84d95bfca58184,True,False,not_applicable,success,
+56ee055ca1a0b668,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/kodey-ai/salesforce-mcp/releases/latest
+66f6b5f98fc35069,True,False,not_applicable,success,
+66d31d81aa497b42,True,False,not_applicable,success,
+1e411a131bf141c5,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/lordbasilaiassistant-sudo/mcp-servers/releases/latest
+73894b611296f7ce,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mintmcp/servers/releases/latest
+b186906e697ee4d8,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ref-tools/ref-tools-mcp/releases/latest
+4f2c705c28bd4600,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/robertalsop/bartram_foundry/releases/latest
+3d940a0d5124cae9,True,False,not_applicable,success,
+b01650902a6ae977,True,False,not_applicable,success,
+70c2e6dea5a901d6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/spideriq/spideriq/releases/latest
+d181002e9eb4154c,True,False,not_applicable,success,
+a31a7101cc5dbdbb,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/thenextgennexus/ai-analytics-mcp-servers/releases/latest
+cf95fcf36aee2d10,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/thenextgennexus/web-intelligence-mcp-servers/releases/latest
+5da7e8591fc89c19,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/timmeck/brain-ecosystem/releases/latest
+dfc5b0087d1efca3,True,False,not_applicable,success,
+c35f47e6d33edbd3,True,False,not_applicable,success,
+04b04b59ba651a46,True,False,not_applicable,success,
+88f7285ff90b71a6,True,False,not_applicable,success,
+bbb6850286329dc6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/0nork/0nmcp/releases/latest
+43f6c6725c58e249,True,False,not_applicable,success,
+172043d7f312c628,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/1fancy/seo-aeo-audit-mcp-ranki/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+9a67d7c3eb7908d1,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/aartiq/servicenow-mcp/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+99b9a4087112126f,True,False,not_applicable,success,
+14ae559be20b0def,True,False,not_applicable,success,
+fc9697e306b71385,True,False,not_applicable,success,
+ef304903a88f27b3,True,False,not_applicable,success,
+64c34f1505331ffa,True,False,not_applicable,success,
+fd02e66b82e0e5bf,True,False,not_applicable,success,
+b30837ccf78223a6,True,False,not_applicable,success,
+7ef63976c762a159,True,False,not_applicable,success,
+b37f4d69274a4ef5,True,False,not_applicable,success,
+2ea4d6c037deb574,True,False,not_applicable,success,
+386a68bd386b0ea6,True,False,not_applicable,success,
+192708ee79a8b72a,True,False,not_applicable,success,
+2767a5d4d77ca285,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/arispay-inc/arispay/releases/latest
+243fb97911071041,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/artkeyai/bhived-mcp/releases/latest
+2edc7f370208e01d,True,False,not_applicable,success,
+c415ff9546b873b0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/autoblocksai/ctxl/releases/latest
+17bb7e9e87a1bd24,True,False,not_applicable,success,
+2e389f1ee7b561d6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/basitmakine/pullapi/releases/latest
+8438863d2f397c21,True,True,fail,success,"Verifying artifact /var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/prov_8438863d2f397c21_p5ouihk1/goldenmatch-2.4.0-py3-none-any.whl: FAILED: expected DSSE bundle content
+
+FAILED: SLSA verification f"
+1b00fa493e45d281,True,False,not_applicable,success,
+7e4850b7feb5a5ce,True,False,not_applicable,success,
+43c0decdf6a17332,True,False,not_applicable,success,
+4f93f44b93d810d7,True,False,not_applicable,success,
+7dc519bd45928c12,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/chrbailey/promptspeak-mcp-server/releases/latest
+ce59db209d5b7a76,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/codereclaimers/support-bot/releases/latest
+566f94e07f3515d1,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/codesentryai/cloud189/releases/latest
+fb459dff89bc7e45,True,False,not_applicable,success,
+e46254342ddeb20b,True,False,not_applicable,success,
+60a1b4bf4e3c503a,True,False,not_applicable,success,
+b61d0dce1a26292f,True,False,not_applicable,success,
+2925988d7110b183,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/digital-defiance/ai-capabilities-suite/releases/latest
+2d6336cbb7a89301,True,False,not_applicable,success,
+a6cbb52e0382ab2f,True,False,not_applicable,success,
+25182c338f482e3a,True,False,not_applicable,success,
+afb04ffd6752dd72,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/drivenbymyai-max/mcp-sputnikx-market/releases/latest
+39008be3b3afe915,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/eliu243/oura-mcp-server/releases/latest
+169e1e84159b02d3,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/erikirby/toolcompare-fyi/releases/latest
+09263a21ba1e155e,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/exa-labs/exa-mcp-server/releases/latest
+305a6ee2b3080496,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/fasuizu-br/speech-ai-examples/releases/latest
+3a70ceac73bc78d1,True,False,not_applicable,success,
+51f17bc6178c8bfa,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/formulahendry/mcp-server-spec-driven-development/releases/latest
+c5fd97a37a22d761,True,False,not_applicable,success,
+4b08714e3ffe7c4e,True,False,not_applicable,success,
+55dfdb177bf62175,True,False,not_applicable,success,
+c85b8930f0c516c9,True,False,not_applicable,success,
+7e9c98a6b0fe9fc6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ggui-ai/ggui/releases/latest
+845fd1215d2bbba7,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/htag-analytics/htag-mcp/releases/latest
+ed02aeeadd6c8145,True,False,not_applicable,success,
+6c75a03637de3e48,True,False,not_applicable,success,
+c8cdb36d5c0dbb61,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ivy-innovation/cubelife/releases/latest
+fcd6c1f0caec6713,True,False,not_applicable,success,
+184d8f78f75c24d2,True,False,not_applicable,success,
+04ee4b30fbbd0833,True,False,not_applicable,success,
+c1a9eafc527955a4,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/kekwanulabs/syncline/releases/latest
+0296ea169830a844,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/keremurat/mcp/releases/latest
+45636570f8c2b573,True,False,not_applicable,success,
+8fe59c0303ed2d04,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/larrylemonbot/larrybuildsai/releases/latest
+6ba94747d94a5ece,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/lexwhiting/settlegrid/releases/latest
+16f606e4f7b6e2a0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/licium-ai/agora/releases/latest
+524a088bb80d82ba,True,False,not_applicable,success,
+b25a50e12b998057,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/markchiang/go-agents/releases/latest
+b6ed199e764b1dc8,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/markusvankempen/zendesk-mcp/releases/latest
+e528e4ab0e42eac9,True,False,not_applicable,success,
+1ed841fc20fe9857,True,False,not_applicable,success,
+09076d254c31f3b0,True,False,not_applicable,success,
+3fb8f3f2f8d97dbc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mova-compact/mova-flat-runner/releases/latest
+1352cbe30246f38d,True,False,not_applicable,success,
+8ba6aa5c67cb3325,True,False,not_applicable,success,
+5dbd913ecec9062a,True,False,not_applicable,success,
+9bcf865aee3f7fff,True,False,not_applicable,success,
+c0025eac38cc0b70,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/opentabs-dev/opentabs/releases/latest
+690f7c2b09dbf504,True,False,not_applicable,success,
+bb81896cecd28e09,True,False,not_applicable,success,
+dece99da75f45494,True,False,not_applicable,success,
+464ddfb1c4241600,True,False,not_applicable,success,
+d968f37514ec352c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/pgalyen1987/nodeproxy/releases/latest
+d34493dbd46a5d06,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/pipeworx-io/mcp-sec/releases/latest
+bfabccc38ff80059,True,False,not_applicable,success,
+230b9d6feb5ce27d,True,False,not_applicable,success,
+13b2771c74d2b6c8,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/rahhuul/cms-mcp-hub/releases/latest
+1d707a4d1a371a70,True,False,not_applicable,success,
+1b919fb6be37a43a,True,False,not_applicable,success,
+366fcdaaec5e0f13,True,False,not_applicable,success,
+431f511622e110df,True,False,not_applicable,success,
+473dc1503de6a51a,True,False,not_applicable,success,
+79808347024cf7d0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/scrapegraphai/scrapegraph-mcp/releases/latest
+7ef277697c8164dc,True,False,not_applicable,success,
+ca957baeae6727b5,True,False,not_applicable,success,
+97c1eaaacf56f16d,True,False,not_applicable,success,
+af1ee0bde61bec73,True,False,not_applicable,success,
+516d499658cce30a,True,False,not_applicable,success,
+536b916ab0029e3b,True,False,not_applicable,success,
+aa806ef5347ee8ce,True,False,not_applicable,success,
+3b2f77310a9c74f4,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/sketchjar/openwarrant/releases/latest
+f61d26a87eb698d0,True,False,not_applicable,success,
+1e16398a51ed21ae,True,False,not_applicable,success,
+5dd9e7c8893c5799,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/1120764116/releases/latest
+11dc3d18de1b78ff,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/tencent-lexiang/lexiang-mcp-server/releases/latest
+7ec2015bbb1f11de,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/thenextgennexus/business-data-mcp-servers/releases/latest
+a46b260959b18b1f,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/thenextgennexus/ecommerce-mcp-servers/releases/latest
+8f37ff2d86f2a91b,True,False,not_applicable,success,
+b499ba0e703ac15c,True,False,not_applicable,success,
+c0e306a42d3f4460,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/twzrd-sol/twzrd-trust/releases/latest
+bc79c5c1928fa5f8,True,False,not_applicable,success,
+3787049563b61fb2,True,False,not_applicable,success,
+5cec91be8f288b67,True,False,not_applicable,success,
+aef7a300c240edc2,True,False,not_applicable,success,
+8eeb5c16e12d65a6,True,False,not_applicable,success,
+9b32f78a19f00bd7,True,False,not_applicable,success,
+22e077e305dfd185,True,False,not_applicable,success,
+e7dcc95b2f21c9b3,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/voidly-ai/voidly-pay/releases/latest
+e62aa447344dc810,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/vybenetwork/solana-mcp-vybe/releases/latest
+ca8b5f2cb8005f05,True,False,not_applicable,success,
+c4bc91ac6b9c1e0e,True,False,not_applicable,success,
+ce96bce7c29f9baf,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/xenarch-ai/xenarch-mcp/releases/latest
+c47ecbf1257c8faa,True,False,not_applicable,success,
+b34e2676c1cd3d00,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/001tmf/blatant-why/releases/latest
+12678891ab4ac7b6,True,False,not_applicable,success,
+9dbad3ae4614e592,True,False,not_applicable,success,
+5944565dafffa379,True,False,not_applicable,success,
+4bc03c3176461b7c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/6figr-com/jobgpt-mcp-server/releases/latest
+5af223142ffbc8af,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/78degrees/mcp-server/releases/latest
+d18a689d6e1ceaac,True,False,not_applicable,success,
+8c454618cbd39a44,True,False,not_applicable,success,
+cc6a581b638704c5,True,False,not_applicable,success,
+6d762316575ac9c5,True,False,not_applicable,success,
+e999b538e891ad78,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/1235763564/releases/latest
+feb4f3fb9b527d58,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/adanb13/cirdan/releases/latest
+a8bf70744f5dde1d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/adelpro/quran-search-engine-mcp/releases/latest
+7100b3ad49b370b9,True,False,not_applicable,success,
+9393e6c91f8bf7ab,True,False,not_applicable,success,
+1cb9e0635e36a4ce,True,False,not_applicable,success,
+99af280b69d618d4,True,False,not_applicable,success,
+3a49503cddeff03b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agenerationforwordz-tech/strata/releases/latest
+68fea67c1a229569,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agenson-tools/agent-output-guard-mcp/releases/latest
+71bfbb04083e87f6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agenson-tools/document-parser-mcp/releases/latest
+a8074d56b3836334,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agenson-tools/structured-data-validator-mcp/releases/latest
+2f78c4553b00bf45,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agenson-tools/web-content-extractor-mcp/releases/latest
+f2063ec53a2cc41a,True,False,not_applicable,success,
+34540b2b118a86d4,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agentaeo/agentaeo-mcp-server/releases/latest
+58770937848427ab,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agentbase1/mcp-server/releases/latest
+78b77ded4005d9a8,True,False,not_applicable,success,
+bd314d7fc62bfb3d,True,False,not_applicable,success,
+a9f1980f29a459e7,True,False,not_applicable,success,
+9ae3092fe5aa3d09,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agentlux/agentlux-mcp/releases/latest
+ca9d5aa320251060,True,False,not_applicable,success,
+b650be22ba3f4d76,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agnuxo1/enigmagent-mcp/releases/latest
+359bd6a900315b90,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/1222296087/releases/latest
+fafd276a9b2274cd,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/agraciag/patxin/releases/latest
+4fd82a20a02b4128,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ah-oh/handbook-mcp-server/releases/latest
+6cd9b642047d3f71,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiappsapi/adaptive-recall/releases/latest
+9ec64421b5da458d,True,False,not_applicable,success,
+db75b4a0403fdda1,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/1045976944/releases/latest
+2308687373def851,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aidalinfo/cloud-mcp/releases/latest
+a91e9fbf954aed4b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiegis-ie/grid/releases/latest
+f185874118b38ca2,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aimino-tech/opendocswork-mcp/releases/latest
+c4254a2021070ae0,True,False,not_applicable,success,
+5885dced372c35f7,True,False,not_applicable,success,
+b349ee9c4a0aab39,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aishwaryshrivastav/vibe-testing/releases/latest
+820ab3d2c7ba79c6,True,False,not_applicable,success,
+5dea9c49aace4401,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-cal/releases/latest
+d32ce9f46d9e0917,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-clawhub/releases/latest
+5e67957e89f69943,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-shopify/releases/latest
+e9e31ce2fe720866,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-vault/releases/latest
+1856c053aa6ef700,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-wheel-size/releases/latest
+2dc9ed7f6652c4de,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aiwerk/mcp-server-wise/releases/latest
+bcbc73419ff62259,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/akkylab/litra-paper-search-mcp/releases/latest
+c860e5e8290739ba,True,False,not_applicable,success,
+ef0ca1f4580f1776,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alephantai/alephant-mcp/releases/latest
+4db5ef1c22835112,True,False,not_applicable,success,
+74fbbb7bb948651f,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alexanderclapp/clirank-mcp-server/releases/latest
+aba257ecaad257da,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alexeibespalov/tridentpublic/releases/latest
+cb3c274dab6763c0,True,False,not_applicable,success,
+36e6603bf30ce306,True,False,not_applicable,success,
+cb7e13e11230ad13,True,False,not_applicable,success,
+fa8290360ae86bff,True,False,not_applicable,success,
+7865eca122830de6,True,False,not_applicable,success,
+88fd5ec4d05c5500,True,False,not_applicable,success,
+86c92d6bb5b1ec66,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alisaitteke/noun-mcp/releases/latest
+9671c17d4471865e,True,False,not_applicable,success,
+a62979a89e01e14e,True,False,not_applicable,success,
+88871b226175e5ba,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/amansingh63/dbhub-analytics/releases/latest
+95c57ed72cd8ffc4,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Read timed out. (read timeout=30)"
+12849fb1bd49b77c,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/amitgurbani/mcp-server-woocommerce/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+524bc6f4b1a75f82,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/amol21p/mcp-interactive-terminal/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+e369564347607e84,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/anexileddev/codeforge/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+9a44c427296f5fd6,False,False,not_applicable,failed,"GitHub API error: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/anioko/archiet-xray/releases/latest (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)""))"
+eee6bf4ea1ef1756,True,False,not_applicable,success,
+8eb443bd2bd8ce33,True,False,not_applicable,success,
+26ee3e10427e6d48,True,False,not_applicable,success,
+8a2133dd91aab740,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/antoinedelorme/gravity-swarm-mcp/releases/latest
+6e2d2f1adae01b6c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/antonpogrebenko-public/rftools-mcp/releases/latest
+306d3c52371fcaca,True,False,not_applicable,success,
+65f26ad5925bf247,True,False,not_applicable,success,
+b9dd1100d1a2f7fa,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/apitier/apitier-mcp-server/releases/latest
+0aab4a37c653fa12,True,False,not_applicable,success,
+66776e5cda19fd98,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aplaceforallmystuff/mcp-threatintel/releases/latest
+49de488a547a88ab,True,False,not_applicable,success,
+6e6f5dbc7e7e5b81,True,False,not_applicable,success,
+1fd715f758b86ae7,True,False,not_applicable,success,
+596a504d62f9a8e9,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/526670343/releases/latest
+ccaf7ed71cf8379d,True,False,not_applicable,success,
+5a7a151c5792497e,True,False,not_applicable,success,
+ecd436c9d99a0793,True,False,not_applicable,success,
+74447081eb129a25,True,False,not_applicable,success,
+150a34282ecb4f03,True,False,not_applicable,success,
+71511fb5913c502f,True,False,not_applicable,success,
+66e6ee9bf1a01027,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/opendatalab/opendatalab-python-sdk/releases/latest
+f2208356401e7b4b,True,False,not_applicable,success,
+ddff18be5b9ee9bb,True,False,not_applicable,success,
+36d2fa023c606dbe,True,False,not_applicable,success,
+324d3e92eeb9a077,True,False,not_applicable,success,
+a04d02d92972317b,True,False,not_applicable,success,
+08702387dc394078,True,False,not_applicable,success,
+d9e7dce2e2f98277,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/eventlet/eventlet/releases/latest
+bb61a6b5f31f33f3,True,False,not_applicable,success,
+7c531171d75168c9,True,False,not_applicable,success,
+e378049555f9d3f5,True,False,not_applicable,success,
+3d071fdbb6a309ce,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/abstractendeavors/abstract_utilities/releases/latest
+ef0537660661edc5,True,False,not_applicable,success,
+554eb071e02d0a50,True,False,not_applicable,success,
+345097ef09129d9c,True,False,not_applicable,success,
+252a4260f27573cd,True,False,not_applicable,success,
+29f9d9f193b81917,True,False,not_applicable,success,
+9b9aeeda163ea842,True,False,not_applicable,success,
+5f0e6413a40daf76,True,False,not_applicable,success,
+cd26eb168f206f39,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/veelion/python-farmhash/releases/latest
+f10f5e94f6b0aa73,True,False,not_applicable,success,
+a2d1da95de403279,True,False,not_applicable,success,
+357ea773e53fb9da,True,False,not_applicable,success,
+dbde8abe1a047d91,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/component/scroll-to/releases/latest
+9df3e4429564983b,True,False,not_applicable,success,
+8e1d4ef556e94fde,True,False,not_applicable,success,
+f784af9284ee8077,True,False,not_applicable,success,
+4f4624815d8b8c8a,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/hukkin/mdformat/releases/latest
+21eb1685714a0c1f,True,False,not_applicable,success,
+cd47978c8c2c7adb,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/fireworks-ai/reward-kit/releases/latest
+6999cefdd75acda1,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/trentm/python-markdown2/releases/latest
+18162fdd7a975f46,True,False,not_applicable,success,
+f9d476e872fb787a,True,False,not_applicable,success,
+b38e3678a13b06df,True,False,not_applicable,success,
+6ef228f21b2349cc,True,False,not_applicable,success,
+e907155aa7f5a466,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/azure/msrestazure-for-python/releases/latest
+ae941fd8f81a91af,True,False,not_applicable,success,
+12e8f400e2a3fbc5,True,False,not_applicable,success,
+d21ef68c88a6d7b9,True,False,not_applicable,success,
+1a263bd48243084a,True,False,not_applicable,success,
+a8326884823ebd86,True,False,not_applicable,success,
+3b4fcaabb915c839,True,False,not_applicable,success,
+00e690ff6dad3429,True,False,not_applicable,success,
+18c1060c9fec5a95,True,False,not_applicable,success,
+0215a3d8c06f1927,True,False,not_applicable,success,
+99074512d67745b1,True,False,not_applicable,success,
+7c30123bf00dff39,True,False,not_applicable,success,
+714ea0fc81567fcb,True,False,not_applicable,success,
+a1e23037873d45bc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/zopefoundation/zope.contenttype/releases/latest
+4b8e629abbe4249e,True,False,not_applicable,success,
+a23d7b28d556e432,True,False,not_applicable,success,
+6a9f8c1890df3109,True,False,not_applicable,success,
+3e21f0069ad43e51,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/simplistix/testfixtures/releases/latest
+51fb67fcc0e96b5a,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/python/typeshed/releases/latest
+1a0fed54217c95d5,True,False,not_applicable,success,
+5856da2622abbc1b,True,False,not_applicable,success,
+5ce003d2d39915fa,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/microsoft/agent365-python/releases/latest
+d19643f41f28d750,True,False,not_applicable,success,
+345fbf8076031dcc,True,False,not_applicable,success,
+0e4dbfbe1ddcd65e,True,False,not_applicable,success,
+8e4f9d3755b27b2f,True,False,not_applicable,success,
+0dcf4863fb629440,True,False,not_applicable,success,
+bb038ad54d371a43,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/x402-foundation/x402/releases/latest
+6ebe995eb4d933b9,True,False,not_applicable,success,
+226dc4abc38afbd9,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/pypa/flit/releases/latest
+27ba6a4cc726f603,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/47988815/releases/latest
+225395f55fe2afc3,True,False,not_applicable,success,
+e82f1324acae3add,True,False,not_applicable,success,
+aed894e43c73c72c,True,False,not_applicable,success,
+05075e0b0bddb0d0,True,False,not_applicable,success,
+5dc914170d654ad7,True,False,not_applicable,success,
+ae9624e0caf491df,True,False,not_applicable,success,
+890ff313fd558f30,True,False,not_applicable,success,
+43ad899a6d6e414e,True,False,not_applicable,success,
+02867a59995fb4b8,True,False,not_applicable,success,
+cb92f5ce41c6394b,True,False,not_applicable,success,
+2695023c3ed26943,True,False,not_applicable,success,
+a8fbd803fbfb3473,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/inspect-js/is-async-function/releases/latest
+8df387c20d64b43c,True,False,not_applicable,success,
+455ba462a5257c4f,True,False,not_applicable,success,
+3ca1f27cdc659855,True,False,not_applicable,success,
+bef4ba0505df2cad,True,False,not_applicable,success,
+270b6753af97b607,True,False,not_applicable,success,
+06982e4858c6c4b2,True,False,not_applicable,success,
+85c6577cd67618fb,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mcfreis/pydtls/releases/latest
+c0cc45147a01ce04,True,False,not_applicable,success,
+356c4709ab283123,True,False,not_applicable,success,
+4af70837b8c5e8ae,True,True,pass,success,
+d9a0d74a02acab00,True,False,not_applicable,success,
+64fbfd731520b1e1,True,False,not_applicable,success,
+f721894ad5a850ef,True,False,not_applicable,success,
+66a9354d0e9211f9,True,False,not_applicable,success,
+a9129abf61cab16c,True,False,not_applicable,success,
+d6b22fe67ace8185,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/warner/python-pure25519/releases/latest
+923d5ce9c68a7d73,True,False,not_applicable,success,
+ed9c585d33ef9d2d,True,False,not_applicable,success,
+e5dec0d18416df3b,True,False,not_applicable,success,
+2375b3e0ce709a14,True,False,not_applicable,success,
+b6c4d86b57011f47,True,False,not_applicable,success,
+e2d266987e5f2321,True,False,not_applicable,success,
+8248897e9d2deb7b,True,False,not_applicable,success,
+b89c9e880888ce2b,True,False,not_applicable,success,
+460cab0406ab7179,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/barttc/pip-check/releases/latest
+e755718dd1df012f,True,False,not_applicable,success,
+f4f9577c40fca377,True,False,not_applicable,success,
+65babe97afdbffe8,True,False,not_applicable,success,
+fdd4e0965465f5e9,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/elyase/geotext/releases/latest
+ca3e0ca2a8f63c7f,True,False,not_applicable,success,
+cde3decceb0ba2aa,True,False,not_applicable,success,
+28605faa4891fda6,True,False,not_applicable,success,
+377065a8d7ce4746,True,False,not_applicable,success,
+7b137ce7f60edf10,True,False,not_applicable,success,
+02aa1d923747a3d3,True,False,not_applicable,success,
+3216f27f5d750f4a,True,False,not_applicable,success,
+f2cd05b123de7f11,True,False,not_applicable,success,
+62524e902ab6261d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/testing-cabal/traceback2/releases/latest
+9772198641187653,True,False,not_applicable,success,
+9748b397d4e1eb89,True,False,not_applicable,success,
+17ac2415ce2f2948,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/stdlib-js/math-base-assert-is-even/releases/latest
+231c18c0c9f55b4d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/mehdidc/clip_benchmark/releases/latest
+69da0cee85c5fdd7,True,False,not_applicable,success,
+c2dbe44afa4a6ba0,True,False,not_applicable,success,
+df216c0096216e9f,True,False,not_applicable,success,
+31fd681aae0627ae,True,False,not_applicable,success,
+2c3a3f4507cec6e7,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alexmojaki/cheap_repr/releases/latest
+4d7f0b1b10284d6e,True,False,not_applicable,success,
+35ed61d403b5ead6,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/lykmapipo/kue-common/releases/latest
+eedc05655d0e89bc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/304344168/releases/latest
+153b35026c532102,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/angel-hernandez91/databricks_api/releases/latest
+2a40d7b158274c24,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/jonschlinkert/is-windows/releases/latest
+be2efe124cfa37e1,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/fizista/django-password-validators/releases/latest
+196db35a2beb7aa6,True,False,not_applicable,success,
+56e863e1263ab81f,True,False,not_applicable,success,
+3507cd6bebc3194f,True,False,not_applicable,success,
+f962f67e8ec24051,True,False,not_applicable,success,
+7cb8e5fc84cf3184,True,True,fail,success,"Verifying artifact /var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/prov_7cb8e5fc84cf3184_tln4kufn/OpenImageIO-3.1.14.1.tar.gz: FAILED: expected DSSE bundle content
+
+FAILED: SLSA verification failed: "
+d89cc093676cba55,True,True,error,success,No matching artifact found for provenance
+158ac8f793e0fdb3,True,False,not_applicable,success,
+e606fd0620174e3b,True,False,not_applicable,success,
+6094b42886155d48,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/456223460/releases/latest
+7b08853645260d33,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aliyun/alibabacloud-python-sdk/releases/latest
+77203eb7161b6970,True,False,not_applicable,success,
+ffc143b1b1b85e62,True,False,not_applicable,success,
+a0a4e09716670fe1,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/i2mint/dol/releases/latest
+cf8316a0f8a7f8a1,True,False,not_applicable,success,
+69e437574349a907,True,False,not_applicable,success,
+d67ff9675daebefa,True,False,not_applicable,success,
+949fb492f367373e,True,False,not_applicable,success,
+6c769b9c3e97e8f8,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/python/typeshed/releases/latest
+407428de2d5202dc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/yanglbme/actions-toolkit/releases/latest
+f7794f17e57a482e,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/matthiasvalvekens/pyhanko/releases/latest
+f8a3a0a77c0b600e,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/python/typeshed/releases/latest
+e863da45cb06b5bc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/twisted/incremental/releases/latest
+bf196728a8279637,True,False,not_applicable,success,
+27448d23907a5772,True,False,not_applicable,success,
+4a1576739bab8154,True,False,not_applicable,success,
+2c5e5c5dd6ffb086,True,False,not_applicable,success,
+c930b8b0030a17a0,True,False,not_applicable,success,
+32ba55846c3bdba1,True,False,not_applicable,success,
+dcaa230a4b04f9c0,True,False,not_applicable,success,
+88ca72d662a761ef,True,False,not_applicable,success,
+aeb7eb3b6ad74588,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/johndoee/deluge-client/releases/latest
+55941944022e19ac,True,False,not_applicable,success,
+693d7f06a7967206,True,False,not_applicable,success,
+2c2f21b4944f7dee,True,False,not_applicable,success,
+01e11ce7810f5eac,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/jsyoo61/tools/releases/latest
+eeae334900daadb2,True,False,not_applicable,success,
+04889c7380e2ebcf,True,False,not_applicable,success,
+e754091407a16e1e,True,False,not_applicable,success,
+cc4b24b2d1c776fd,True,False,not_applicable,success,
+088a4ee4c10e60f2,True,False,not_applicable,success,
+abb4076a1c89c98b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alishtory/qrcode-terminal/releases/latest
+2ac0d39176ae31e2,True,False,not_applicable,success,
+fc35102d39fb8d47,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/stadelmanma/tree-sitter-fortran/releases/latest
+27ad6947093f7156,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/ponty/easyprocess/releases/latest
+3c2af51c5850d91e,True,False,not_applicable,success,
+037b90e595dfe430,True,False,not_applicable,success,
+0218dcf8e57e802b,True,False,not_applicable,success,
+5a2c8dac7424981e,True,False,not_applicable,success,
+aa53430e57d994f2,True,False,not_applicable,success,
+a3e58fc40c8c1acc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/colcon/colcon-argcomplete/releases/latest
+f9958283d88b5fd2,True,False,not_applicable,success,
+a29dd0724c5af666,True,False,not_applicable,success,
+28aee20eddaa7260,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/django-webtest/django-webtest/releases/latest
+b38212dcbc3c2a8e,True,True,error,failed,"('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+5971274018b72ca4,True,False,not_applicable,success,
+ee568aff83215571,True,False,not_applicable,success,
+de294e9755f72b49,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/tree-sitter/tree-sitter-xml/releases/latest
+c18f1292e9c8c247,True,False,not_applicable,success,
+dec9b37b86434c9c,True,False,not_applicable,success,
+8ab00e80b92fa6dc,True,False,not_applicable,success,
+4c78ea8b9ac1a523,True,False,not_applicable,success,
+2008b5d341cd012a,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/python/mypy/releases/latest
+631975697642ec8a,True,False,not_applicable,success,
+69f7c02e00049fbf,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/hjson/hjson-py/releases/latest
+481f374eb940a83a,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/colcon/colcon-output/releases/latest
+9d070cc2d9e5178f,True,False,not_applicable,success,
+8bcbaf1187f40201,True,False,not_applicable,success,
+423098769ee31206,True,False,not_applicable,success,
+1d5f74c042896ee8,True,False,not_applicable,success,
+1f7c3c6b8112cb4d,True,False,not_applicable,success,
+9d27dccf15c021af,True,False,not_applicable,success,
+42f23ece3856c420,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/fokko/mmhash/releases/latest
+92ce93982c403cdd,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/konstantint/matplotlib-venn/releases/latest
+5c15f3db216d9fcb,True,False,not_applicable,success,
+6a57f6b7eb6ced51,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/alphanome-ai/sec-parser/releases/latest
+600425bb7d5f22a1,True,False,not_applicable,success,
+3bc151d9707b449c,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/globality-corp/openapi/releases/latest
+cb5d8a16ece7d919,True,False,not_applicable,success,
+19f8881531c8e1dc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/zulip/python-zulip-api/releases/latest
+0387fcc2d0002619,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/polymarket/py-builder-signing-sdk/releases/latest
+53a182315b1f6dc4,True,False,not_applicable,success,
+b4715a256ed8fb28,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repositories/301778823/releases/latest
+3c053f30fcacb5ad,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/timofurrer/singleton/releases/latest
+d67ac7d502ab81ca,True,False,not_applicable,success,
+44f882492bf964cf,True,False,not_applicable,success,
+60d6f43ab80c4349,True,False,not_applicable,success,
+c8ab31e45e4eb61b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/zoominfo/api-auth-python-client/releases/latest
+43c7564cb47bd52f,True,False,not_applicable,success,
+5a9545d60586c63d,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/rdfjs-base/to-ntriples/releases/latest
+f529511ce3492ac8,True,False,not_applicable,success,
+4692c712be707139,True,False,not_applicable,success,
+08974b344f5a9634,True,False,not_applicable,success,
+09a1f40ad87941f7,True,False,not_applicable,success,
+ae91838b48d37aef,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/cybrid-app/cybrid-api-organization-python/releases/latest
+c2336a8d5005ce8d,True,False,not_applicable,success,
+9f38d828d92275e8,True,False,not_applicable,success,
+18096c3dca70b634,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/eerimoq/pbtools/releases/latest
+f714c0c008071b34,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/areski/python-nvd3/releases/latest
+7792c63657b0945a,True,False,not_applicable,success,
+96162a7fcdd1398a,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aliyun/alibabacloud-gateway/releases/latest
+1a0b30f8cbe09928,True,False,not_applicable,success,
+62fa51ef473fc483,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/hexgrad/kokoro/releases/latest
+b6ca8457bd3c3910,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/vi3k6i5/flashtext/releases/latest
+8f3ccb56b0a9b6de,True,False,not_applicable,success,
+89b580f37cd13f99,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/scour-project/scour/releases/latest
+e2aeb76ada51855c,True,False,not_applicable,success,
+e9789c81a7e6e3ee,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/jazzband/django-hosts/releases/latest
+ae75295c471c3a15,True,False,not_applicable,success,
+9c61858923a09581,True,False,not_applicable,success,
+6654d9a8932b5eef,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/pyrustic/kvf/releases/latest
+e49d8ca570ad8588,True,False,not_applicable,success,
+eb4e52c4e5e95d93,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aziele/unique-namer/releases/latest
+0a4f99acfbb1fd1c,True,False,not_applicable,success,
+9c71773f89f66db7,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/bridgecrewio/detect-secrets/releases/latest
+7f726df2852c0c6d,True,False,not_applicable,success,
+cd5ad617bf0f9deb,True,False,not_applicable,success,
+42ff91b5704d3bdc,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/meshy/colour-runner/releases/latest
+e396c457e3ecc424,True,False,not_applicable,success,
+ebfd6a1308a5e98f,True,False,not_applicable,success,
+9f12c58d2422eded,True,False,not_applicable,success,
+1a6654c5098765f6,True,False,not_applicable,success,
+226ec74755a3b68a,True,False,not_applicable,success,
+811fb0a17973d911,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/miguelmota/buffer-to-arraybuffer/releases/latest
+160033bcff25d881,True,False,not_applicable,success,
+87965fbb631798bc,True,False,not_applicable,success,
+95906ec10eb9e22b,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/edwardgeorge/virtualenv-clone/releases/latest
+9c97734332503521,True,False,not_applicable,success,
+327e11e1eae96f08,True,False,not_applicable,success,
+46034fd696f805eb,True,False,not_applicable,success,
+42bbcdc7ae7a1b6a,True,False,not_applicable,success,
+6cf865593a1af61f,True,False,not_applicable,success,
+48e9c729d749e368,True,False,not_applicable,success,
+b1a8b6f5277d9ebb,True,False,not_applicable,success,
+d7a05e45045f3a55,True,False,not_applicable,success,
+dfd99c328a56b25a,True,False,not_applicable,success,
+2fd56bc948db0ad3,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/aurzenligl/prophy/releases/latest
+af583dd918614854,True,False,not_applicable,success,
+d3a425a094a076e3,True,False,not_applicable,success,
+78baf9d51cd962b5,True,False,not_applicable,success,
+bd713971398d1bf0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/cslu-nlp/nlup/releases/latest
+3a7a991a629302d5,True,False,not_applicable,success,
+12e123a2b205f802,True,False,not_applicable,success,
+25593e23c3ab04e0,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/openfisca/openfisca-core/releases/latest
+dc2dd92581cc8ef4,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/altimateai/datapilot-cli/releases/latest
+075caf946b906413,True,False,not_applicable,success,
+ea184adaedce8c22,True,False,not_applicable,success,
+d89ff8a33c016023,True,False,not_applicable,success,
+e1e3b949e62b1de3,True,False,not_applicable,success,
+9decdd329cdb72d6,True,False,not_applicable,success,
+6d01f269cfc51d23,False,False,not_applicable,failed,GitHub API error: 404 Client Error: Not Found for url: https://api.github.com/repos/wbond/oscrypto/releases/latest
+b554f06699e3daf6,True,False,not_applicable,success,
+9180360652f3a7be,True,False,not_applicable,success,
+f65d1944c211cffb,True,False,not_applicable,success,
+a35e0eb4a762519f,True,False,not_applicable,success,
+80fe72e54d4847ce,True,False,not_applicable,success,
+e4ee86301aab4814,True,False,not_applicable,success,
+0730e665cfa22dd0,True,False,not_applicable,success,
+3a9022b33cc71200,True,False,not_applicable,success,
+7dd793ad8681433f,True,False,not_applicable,success,
+6e9bdbde77ba66eb,True,False,not_applicable,success,
